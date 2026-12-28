@@ -15,6 +15,10 @@ class Solution {
                 else if(st.peek()<=-i) st.pop();
             }
         }
-        return st.stream().mapToInt(Integer::intValue).toArray();
+        int[] res = new int[st.size()];
+        for (int i = res.length - 1; i >= 0; i--) {
+            res[i] = st.pop();
+        }
+        return res;
     }
 }
