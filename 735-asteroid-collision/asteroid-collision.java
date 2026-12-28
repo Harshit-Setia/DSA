@@ -2,7 +2,7 @@ class Solution {
     public int[] asteroidCollision(int[] asteroids) {
         Stack<Integer> st=new Stack<>();
         for(int i:asteroids){
-            if(st.isEmpty()||i>=0||st.peek()<0){
+            if(i>=0){
                 st.add(i);
             }
             else{
