@@ -4,10 +4,10 @@
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
         int start=1;
-        while(start<=n){
+        while(start<n){
             int mid=(n-start)/2+start;
             if(isBadVersion(mid)){
-                n=mid-1;
+                n=mid;
             }
             else{
                 start=mid+1;
